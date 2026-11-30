@@ -12,6 +12,16 @@
                 <controller>index</controller>
                 <action>index</action>
                 <icon>fa-angle-double-right</icon>
+                <pages>
+                    <product-measurement-unit-edit>
+                        <label>Edit Measurement Unit</label>
+                        <title>Edit Measurement Unit</title>
+                        <bundle>product-measurement-unit-gui</bundle>
+                        <controller>index</controller>
+                        <action>edit</action>
+                        <visible>0</visible>
+                    </product-measurement-unit-edit>
+                </pages>
             </product-measurement-units>
         </pages>
     </administration>
